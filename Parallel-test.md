@@ -2,8 +2,10 @@
 
 * When MPI is used, all tests are run with mpiexec or similar.
 * ADD_ELMER_TEST macro will be modified so that the list of number of tasks used in the test is added as an optional argument.
-* RUN_ELMER_TEST macro needs an additional argument which determines if the ElmerGrid is executed or an existing mesh is used.
-* ElmerGrid calls that generate non-partitioned mesh are done in runtest.cmake file of each test if needed.
-* RUN_ELMER_TEST macro executes the ElmerGrid commands that partition the mesh with given numbers of partitions.
+* New macro is created for mesh partitioning. The number of partitions is read from the list that was set as an cache variable by the ADD_ELMER_TEST macro. The macro needs the ElmerGrid parameters as an input 
+* RUN_ELMER_TEST macro executes the test with the correct numbers of tasks. User can set two environment variables that limit the number of tasks to be used (upper and lower bounds inclusive).
+
+Things to be checked:
+* How can we skip tests? Is there an option to have a status skipped instead of fail or ok?
 
 
