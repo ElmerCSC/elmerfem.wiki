@@ -14,7 +14,7 @@ This is written minding people who have write access to Elmer github repository.
 
 * Direct commits in devel branch are only for compact fixes
 * Make feature branches when working on new features or larger fixes
-* When a feature branch is merged back to ```devel``` (see policy 1.) delete the branch f.ex. in github.
+* When a feature branch is merged back to ```devel``` (see policy 1.), and is no longer developed, delete the feature branch.
 * When working locally on a remote tracking feature branch, pull with ```--rebase``` to apply your local changes on top of remote. This way we avoid possibly unnecessary merge commits in feature branches.
 
   For example, assume branch ```feature2```:
