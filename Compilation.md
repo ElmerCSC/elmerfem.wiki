@@ -28,7 +28,7 @@ development version of elmer.
    SET(CMAKE_Fortran_COMPILER "gfortran" CACHE STRING "")
    ```
 
-   Here you can choose the installation directory for Elmer as well.
+   Here you can choose the installation directory for Elmer as well by modifying variable CMAKE_INSTALL_PREFIX.
 
 1. Generate build scripts
    ```bash
@@ -40,7 +40,7 @@ development version of elmer.
    The build configuration can be further edited using e.g. `ccmake` tool
    or `cmake-gui` application.
 
-1. Build
+1. Build and install
    ```bash
    $ make -jN install
    ```
