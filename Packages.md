@@ -4,6 +4,7 @@
 
 Following Ubuntu packages are provided by launchpad.
 
+* 17.10 from devel branch
 * 16.04 from devel branch
 * 15.04 outdated
 * 15.10 outdated
