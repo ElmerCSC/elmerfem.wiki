@@ -10,6 +10,13 @@ Following Ubuntu packages are provided by launchpad.
 * 15.10 outdated
 * 14.04 from devel branch
 
+To install these packages use `apt-get`:
+```bash
+$ sudo add-apt-repository ppa:elmer-csc-ubuntu/elmer-csc-ppa
+$ sudo apt-get update
+$ sudo apt-get install elmerfem-csc
+```
+
 For more information visit [launchpad Elmer CSC ubuntu
 packaging](https://launchpad.net/~elmer-csc-ubuntu/+archive/ubuntu/elmer-csc-ppa)
 page.
