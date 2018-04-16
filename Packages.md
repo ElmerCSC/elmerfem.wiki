@@ -28,6 +28,20 @@ page.
 
 Both builds are with/without MPI. They are located [here](http://www.nic.funet.fi/pub/sci/physics/elmer/bin/windows/).
 
+## MacOS
+
+MacOS builds are provided as [Homebrew](http://bere.sh) taps. The script installs latest commit from `devel` branch and includes elmerice:
+
+```bash
+$ brew tap elmercsc/homebrew-elmerfem
+$ brew install elmer --HEAD --with-elmerice
+```
+
+For more build options run `brew info elmer`. However, some of the options
+might not function properly as homebrew improving rapidly, and you are
+encouraged to file an issue or to make a pull request at the [Tap
+repository](https://github.com/elmercsc/homebrew-elmerfem).
+
 ## Virtual machine
 
 Virtual machine based on Linux Mint with Elmer installed is located [here](http://www.nic.funet.fi/pub/sci/physics/elmer/bin/VirtualMachines/).
