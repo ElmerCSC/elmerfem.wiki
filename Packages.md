@@ -4,6 +4,9 @@
 
 Following Ubuntu packages are provided by launchpad.
 
+* 18.04 from devel branch:
+    * `elmerfem-csc` (ElmerGUI not included)
+    * `elmerfem-csc-eg` (ElmerGUI included)
 * 17.10 from devel branch, w/o ElmerGUI
 * 16.04 from devel branch
 * 15.04 outdated
