@@ -9,6 +9,7 @@ Following Ubuntu packages are provided by launchpad.
     * `elmerfem-csc-eg` (ElmerGUI included) ([packaging rules](https://github.com/CSCfi/elmer-packaging-bionic-eg))
 * 17.10 from devel branch, w/o ElmerGUI ([packaging rules](https://github.com/CSCfi/elmer-packaging-zesty))
 * 16.04 from devel branch
+    * `elmerfem-csc`
 * 15.04 outdated
 * 15.10 outdated
 * 14.04 from devel branch
