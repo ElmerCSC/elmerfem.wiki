@@ -27,6 +27,7 @@ development version of elmer.
    SET(CMAKE_CXX_COMPILER "g++" CACHE STRING "")
    SET(CMAKE_Fortran_COMPILER "gfortran" CACHE STRING "")
    ```
+   In a pre-cache file the user can choose the installation directory for Elmer as well by modifying variable the `CMAKE_INSTALL_PREFIX` to change the default installation path (`/usr/local/elmer`).
    In order to enable MPI (parallel runs) in Elmer, one should include the following line
    ```cmake
    SET(WITH_MPI TRUE CACHE BOOL "")
@@ -39,7 +40,7 @@ development version of elmer.
    ```cmake
    SET(WITH_LUA  TRUE  CACHE BOOL "") 
    ```
-   In a pre-cache fileyou can choose the installation directory for Elmer as well by modifying variable the `CMAKE_INSTALL_PREFIX` to change the default installation path (`/usr/local/elmer`).
+   
 
 1. Generate build scripts
    ```bash
