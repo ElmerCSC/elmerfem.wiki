@@ -8,6 +8,7 @@ development version of elmer.
     1. a compiler suite providing C,C++ and Fortran 95 compiler (e.g. GNU gcc, g++, gfortran)
     1. cmake
     1. optimally, one provides a fast installation of BLAS and Lapack (e.g., MKL, or OpenBlas)
+    1. a MPI (e.g., OpenMPI) is needed to enable parallel MPI runs
     1. optionally, solver libraries (need version with headers), such as MUMPS and Hypre can be added 
 
 1. Retrieve the source and unpack it. Here we clone the whole repository:
