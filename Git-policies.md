@@ -24,4 +24,4 @@ This is written minding people who have write access to Elmer github repository.
         First, rewinding head to replay your work on top of it...
         Applying: test-commit
 
-
+* Even if you're hesitant to merge your feature branch (e.g. a PhD thesis) to devel, please try to merge devel frequently to your feature branch to minimize merge conflicts in the future. 
